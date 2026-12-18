@@ -34,7 +34,7 @@ cabal build
 Forward-only layer definitions for a 2-layer MLP:
 
 - `NetParams` stores weights as `Circuit.Mat.Dense.Matrix` and biases as
-  `Harpie.Array` vectors.
+  `NumHask.Array` vectors.
 - `linear1`, `bias1`, `relu1`, `linear2`, `bias2` are `Circuit.Learn.Para`
   morphisms.
 - `model` composes the layers; `forward` runs inference.

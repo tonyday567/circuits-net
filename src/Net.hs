@@ -5,7 +5,7 @@
 -- ecosystem.
 --
 -- * 'NetParams' stores weights as 'Circuit.Mat.Dense.Matrix' and biases as
---   'Harpie.Array' vectors.
+--   'NumHask.Array' vectors.
 -- * Linear layers use 'Circuit.Mat.Dense.matVec'.
 -- * The full model is a 'Circuit.Learn.Para' composition, so inference
 --   reuses the same parameter threading as the rest of circuits-learn.
@@ -38,10 +38,10 @@ import Circuit.Mat.Dense (Matrix (..), matVec)
 import Control.Category (Category (..))
 import Data.These (These (..))
 import Data.Vector.Unboxed qualified as VU
-import Harpie.Array (Array, arrayAs)
-import Harpie.Array qualified as A
 import NumHask.Algebra.Additive (Additive, sum, zero)
 import NumHask.Algebra.Multiplicative (Multiplicative)
+import NumHask.Array (Array, arrayAs)
+import NumHask.Array qualified as A
 import Prelude hiding (id, sum, (.))
 
 -- | A 'These'-based boundary distinguishes inference-only, gradient-only,

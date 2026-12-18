@@ -51,8 +51,8 @@ library
     circuits-diff >=0.1 && <0.2,
     circuits-learn >=0.1 && <0.2,
     circuits-mat >=0.1 && <0.2,
-    harpie >=0.3 && <0.4,
     numhask >=0.14 && <0.15,
+    numhask-array >=0.3 && <0.4,
     these >=1.1 && <1.3,
     vector >=0.12 && <0.14,
 
@@ -65,4 +65,4 @@ executable circuits-net-axioma
     base >=4.20 && <5,
     circuits-mat,
     circuits-net,
-    harpie >=0.3 && <0.4,
+    numhask-array >=0.3 && <0.4,

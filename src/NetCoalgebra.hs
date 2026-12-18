@@ -49,11 +49,11 @@ import Circuit.Diff.Param (DiffP (..), runDiffP)
 import Circuit.Learn.Ephemeral (Progress (..), sgd)
 import Circuit.Mat.Dense (Matrix (..), matTimes, matVec)
 import Data.Vector.Unboxed qualified as VU
-import Harpie.Array (Array, arrayAs)
-import Harpie.Array qualified as A
 import Net qualified
 import NumHask.Algebra.Additive (zero)
 import NumHask.Algebra.Multiplicative (one)
+import NumHask.Array (Array, arrayAs)
+import NumHask.Array qualified as A
 import Prelude hiding (id, (.))
 
 -- | Flatten all parameters into a single vector.

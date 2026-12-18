@@ -15,8 +15,6 @@ module Main where
 
 import Circuit.Mat.Dense (Matrix (..), fromLists, matPlus, matTimes, toLists)
 import Data.List qualified as List
-import Harpie.Array (arrayAs)
-import Harpie.Array qualified as A
 import Net (NetParams (..), netParamsFromArrays)
 import NetCoalgebra
   ( forward,
@@ -28,6 +26,8 @@ import NetCoalgebra
     trainNetCoalgebra,
     trainStep,
   )
+import NumHask.Array (arrayAs)
+import NumHask.Array qualified as A
 import System.Exit (exitFailure, exitSuccess)
 import Prelude hiding (id, (.))
 
