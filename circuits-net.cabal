@@ -13,7 +13,7 @@ synopsis: Modular neural network as a circuits-ecosystem client
 description:
   A small neural-network library rebuilt on the circuits ecosystem:
   circuits-mat for linear algebra, circuits-diff for reverse-mode gradients,
-  circuits-learn for optimiser processes, and Circuit.Poly for the
+  circuits-learn for optimiser processes, and Circuit.Uniform for the
   polynomial model of the forward pass.
 
 build-type: Simple
